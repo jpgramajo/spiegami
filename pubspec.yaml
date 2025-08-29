@@ -1,5 +1,5 @@
 name: spiegami
-description: "A new Flutter project."
+description: "Spiegami is a powerful and intuitive mobile app that helps you understand and rewrite text using the power of on-device AI. Whether you need to summarize a long article, explain a complex concept, or change the tone of your writing, Spiegami has you covered."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev

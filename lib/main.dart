@@ -147,6 +147,15 @@ class _MyHomePageState extends State<MyHomePage> {
             onPressed: () {
               showAboutDialog(
                 context: context,
+                applicationIcon: ClipRRect(
+                  borderRadius: BorderRadius.circular(8),
+                  child: Image.asset(
+                    "assets/images/app_logo.jpeg",
+                    width: 50,
+                    height: 50,
+                    fit: BoxFit.cover,
+                  ),
+                ),
                 applicationName: 'Spiegami',
                 applicationVersion: '1.0.0',
                 applicationLegalese: '© ${DateTime.now().year} Spiegami',
